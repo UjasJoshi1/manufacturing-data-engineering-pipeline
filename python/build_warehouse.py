@@ -1,8 +1,5 @@
-from sqlalchemy import create_engine, text
-
-engine = create_engine(
-    "mysql+pymysql://root:winner@127.0.0.1:3306/manufacturing_dw"
-)
+from sqlalchemy import text
+from database import engine
 
 with engine.begin() as connection:
 

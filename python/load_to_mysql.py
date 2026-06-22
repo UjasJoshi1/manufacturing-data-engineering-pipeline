@@ -1,11 +1,19 @@
+from database import *
+
+print(dir())
 import pandas as pd
-from sqlalchemy import create_engine
+
+import sys
+
+print("PYTHON EXE =", sys.executable)
+
+from database import DATABASE_URL
+
+print("DATABASE URL =", DATABASE_URL)
 
 file_path = r"data/AdventureWorks2019Export.xls"
 
-engine = create_engine(
-    "mysql+pymysql://root:winner@127.0.0.1:3306/manufacturing_dw"
-)
+
 
 xls = pd.ExcelFile(file_path)
 

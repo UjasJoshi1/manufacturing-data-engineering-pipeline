@@ -1,0 +1,28 @@
+services:
+
+  mysql:
+    image: mysql:8.0
+    container_name: manufacturing_mysql
+
+    environment:
+      MYSQL_ROOT_PASSWORD: winner
+      MYSQL_DATABASE: manufacturing_dw
+
+    ports:
+      - "3307:3306"
+
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+  etl:
+    build: .
+    container_name: manufacturing_etl
+
+    environment:
+      DATABASE_URL: mysql+pymysql://root:winner@mysql:3306/manufacturing_dw
+
+    depends_on:
+      - mysql
+
+volumes:
+  mysql_data:
