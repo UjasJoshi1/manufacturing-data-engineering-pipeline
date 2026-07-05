@@ -1,5 +1,13 @@
 venv/
-logs/
-data/
+dbt_env/
+
 __pycache__/
 *.pyc
+
+logs/
+airflow/logs/
+
+.env
+.vscode/
+.idea/
+.DS_Store

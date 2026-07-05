@@ -1,0 +1,16 @@
+venv
+dbt_env
+.git
+__pycache__
+*.pyc
+
+logs
+airflow/logs
+airflow/plugins
+airflow/__pycache__
+
+manufacturing_analytics/target
+manufacturing_analytics/logs
+manufacturing_analytics/dbt_packages
+
+*.log

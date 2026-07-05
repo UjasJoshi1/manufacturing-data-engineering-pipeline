@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: manufacturing
+    database: manufacturing_dw
+    schema: manufacturing_dw
+
+    tables:
+      - name: product
+      - name: transactionhistory
+      - name: workorder
+      - name: purchaseorderdetail
+      - name: workorderrouting

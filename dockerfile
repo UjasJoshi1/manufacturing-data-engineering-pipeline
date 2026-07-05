@@ -6,4 +6,4 @@ COPY . .
 
 RUN pip install --no-cache-dir -r requirements.txt
 
-CMD ["python", "python/run_pipeline.py"]
+CMD ["tail", "-f", "/dev/null"]

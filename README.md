@@ -1,16 +1,7 @@
-# Manufacturing Data Warehouse Project
+# End-to-End Manufacturing Data Engineering Pipeline
 
-Built using:
+## Overview
 
-- Python
-- Pandas
-- MySQL
-- SQLAlchemy
-- Git
+This project demonstrates an end-to-end Data Engineering pipeline built using Python, MySQL, Docker, Airflow, and dimensional modeling principles.
 
-Features:
-- Data Profiling
-- Validation Rules
-- Relationship Checks
-- ETL Pipeline
-- Star Schema Warehouse
+The pipeline ingests raw manufacturing data, performs ETL processing, validates data quality, builds a star schema warehouse, and orchestrates the
